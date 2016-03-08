@@ -1,4 +1,4 @@
-# GROUP 3 - USTH INT2.8
+# GROUP 2 - USTH INT2.8
 
 ## Members:
 * Trần Quang Duy
