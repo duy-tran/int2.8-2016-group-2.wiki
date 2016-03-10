@@ -8,3 +8,4 @@
 * Nguyễn Đức Tùng 
 
 ## Our project:
+Building web version of Tinder - Famous friend finder app
